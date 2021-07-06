@@ -25,4 +25,5 @@ Rewards/Penalties:
 
 Win/Loss Condition:
 - All enemies are killed (win)
-- Base is destoryed (loss)
+- Base is destroyed (loss)
+- Player is killed (loss)
